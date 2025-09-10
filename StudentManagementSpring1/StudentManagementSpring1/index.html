@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spring Flowers School - Welcome</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <!-- Inline SVG logo -->
+      <svg width="48" height="48" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="46" stroke="#2b6cb0" stroke-width="4" fill="#ffffff"/>
+        <path d="M50 20 C62 34, 78 40, 72 62 C66 84, 50 76, 50 76 C50 76, 34 84, 28 62 C22 40, 38 34, 50 20 Z" fill="#2b6cb0"/>
+      </svg>
+      <span class="school-name">Spring Flowers School</span>
+    </div>
+
+    <nav class="menu">
+      <a href="index.html" class="menu-item active">Home</a>
+      <a href="profile.html" class="menu-item">Student Profile</a>
+      <a href="#" class="menu-item">About</a>
+      <a href="#" class="menu-item">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <h1>Welcome to Spring Flowers School</h1>
+      <p>Manage student information easily and securely.</p>
+      <div class="actions">
+        <a class="btn" href="profile.html">View Student Profile</a>
+        <button class="btn ghost" onclick="showSampleInfo()">Quick Preview</button>
+      </div>
+    </section>
+
+    <section id="preview" class="preview hidden" aria-hidden="true">
+      <h2>Sample Student</h2>
+      <div class="card">
+        <div class="card-left">
+          <img src="images/avatar.svg" alt="avatar" width="120" height="120"/>
+        </div>
+        <div class="card-right">
+          <h3 id="pname">Name: Priya Sharma</h3>
+          <p id="pclass">Class: 10-A</p>
+          <p id="proll">Roll No: 34</p>
+          <p id="pemail">Email: priya.sharma@example.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Spring Flowers School</p>
+  </footer>
+
+<script>
+function showSampleInfo(){
+  const preview = document.getElementById('preview');
+  preview.classList.toggle('hidden');
+  preview.setAttribute('aria-hidden', preview.classList.contains('hidden'));
+}
+</script>
+</body>
+</html>
